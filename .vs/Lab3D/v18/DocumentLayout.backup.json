@@ -1,0 +1,226 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "\\\\ADESTA\\Users\\memor\\source\\repos\\Lab3D\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{96AD42A5-7B3E-4349-95BC-C89638D5AB69}|Lab3D\\Lab3D.csproj|\\\\adesta\\users\\memor\\source\\repos\\lab3d\\lab3d\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96AD42A5-7B3E-4349-95BC-C89638D5AB69}|Lab3D\\Lab3D.csproj|\\\\adesta\\users\\memor\\source\\repos\\lab3d\\lab3d\\models\\house3d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96AD42A5-7B3E-4349-95BC-C89638D5AB69}|Lab3D\\Lab3D.csproj|\\\\adesta\\users\\memor\\source\\repos\\lab3d\\lab3d\\models\\torus3d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96AD42A5-7B3E-4349-95BC-C89638D5AB69}|Lab3D\\Lab3D.csproj|\\\\adesta\\users\\memor\\source\\repos\\lab3d\\lab3d\\models\\sphere3d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96AD42A5-7B3E-4349-95BC-C89638D5AB69}|Lab3D\\Lab3D.csproj|\\\\adesta\\users\\memor\\source\\repos\\lab3d\\lab3d\\models\\cone3d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96AD42A5-7B3E-4349-95BC-C89638D5AB69}|Lab3D\\Lab3D.csproj|\\\\adesta\\users\\memor\\source\\repos\\lab3d\\lab3d\\models\\truncatedpyramid3d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96AD42A5-7B3E-4349-95BC-C89638D5AB69}|Lab3D\\Lab3D.csproj|\\\\adesta\\users\\memor\\source\\repos\\lab3d\\lab3d\\models\\parallelepiped3d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96AD42A5-7B3E-4349-95BC-C89638D5AB69}|Lab3D\\Lab3D.csproj|\\\\adesta\\users\\memor\\source\\repos\\lab3d\\lab3d\\models\\triangularprism3d.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96AD42A5-7B3E-4349-95BC-C89638D5AB69}|Lab3D\\Lab3D.csproj|\\\\adesta\\users\\memor\\source\\repos\\lab3d\\lab3d\\models\\dodecahedron3d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96AD42A5-7B3E-4349-95BC-C89638D5AB69}|Lab3D\\Lab3D.csproj|\\\\adesta\\users\\memor\\source\\repos\\lab3d\\lab3d\\models\\icosahedron3d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96AD42A5-7B3E-4349-95BC-C89638D5AB69}|Lab3D\\Lab3D.csproj|\\\\adesta\\users\\memor\\source\\repos\\lab3d\\lab3d\\models\\octahedron3d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96AD42A5-7B3E-4349-95BC-C89638D5AB69}|Lab3D\\Lab3D.csproj|\\\\adesta\\users\\memor\\source\\repos\\lab3d\\lab3d\\models\\cube3d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96AD42A5-7B3E-4349-95BC-C89638D5AB69}|Lab3D\\Lab3D.csproj|\\\\adesta\\users\\memor\\source\\repos\\lab3d\\lab3d\\models\\tetrahedron3d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "House3D.cs",
+              "DocumentMoniker": "\\\\ADESTA\\Users\\memor\\source\\repos\\Lab3D\\Lab3D\\Models\\House3D.cs",
+              "RelativeDocumentMoniker": "Lab3D\\Models\\House3D.cs",
+              "ToolTip": "\\\\ADESTA\\Users\\memor\\source\\repos\\Lab3D\\Lab3D\\Models\\House3D.cs",
+              "RelativeToolTip": "Lab3D\\Models\\House3D.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T05:36:03.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Torus3D.cs",
+              "DocumentMoniker": "\\\\ADESTA\\Users\\memor\\source\\repos\\Lab3D\\Lab3D\\Models\\Torus3D.cs",
+              "RelativeDocumentMoniker": "Lab3D\\Models\\Torus3D.cs",
+              "ToolTip": "\\\\ADESTA\\Users\\memor\\source\\repos\\Lab3D\\Lab3D\\Models\\Torus3D.cs",
+              "RelativeToolTip": "Lab3D\\Models\\Torus3D.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAwH0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T05:33:53.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TriangularPrism3D.cs.cs",
+              "DocumentMoniker": "\\\\ADESTA\\Users\\memor\\source\\repos\\Lab3D\\Lab3D\\Models\\TriangularPrism3D.cs.cs",
+              "RelativeDocumentMoniker": "Lab3D\\Models\\TriangularPrism3D.cs.cs",
+              "ToolTip": "\\\\ADESTA\\Users\\memor\\source\\repos\\Lab3D\\Lab3D\\Models\\TriangularPrism3D.cs.cs",
+              "RelativeToolTip": "Lab3D\\Models\\TriangularPrism3D.cs.cs",
+              "ViewState": "AQIAAFYAAAAAAAAAAAAgwJIAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T05:13:48.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Dodecahedron3D.cs",
+              "DocumentMoniker": "\\\\ADESTA\\Users\\memor\\source\\repos\\Lab3D\\Lab3D\\Models\\Dodecahedron3D.cs",
+              "RelativeDocumentMoniker": "Lab3D\\Models\\Dodecahedron3D.cs",
+              "ToolTip": "\\\\ADESTA\\Users\\memor\\source\\repos\\Lab3D\\Lab3D\\Models\\Dodecahedron3D.cs",
+              "RelativeToolTip": "Lab3D\\Models\\Dodecahedron3D.cs",
+              "ViewState": "AQIAAGQAAAAAAAAAAAAgwKAAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T05:13:48.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Octahedron3D.cs",
+              "DocumentMoniker": "\\\\ADESTA\\Users\\memor\\source\\repos\\Lab3D\\Lab3D\\Models\\Octahedron3D.cs",
+              "RelativeDocumentMoniker": "Lab3D\\Models\\Octahedron3D.cs",
+              "ToolTip": "\\\\ADESTA\\Users\\memor\\source\\repos\\Lab3D\\Lab3D\\Models\\Octahedron3D.cs",
+              "RelativeToolTip": "Lab3D\\Models\\Octahedron3D.cs",
+              "ViewState": "AQIAABsAAAAAAAAAAADwv1wAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T05:13:48.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "\\\\ADESTA\\Users\\memor\\source\\repos\\Lab3D\\Lab3D\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Lab3D\\MainWindow.xaml",
+              "ToolTip": "\\\\ADESTA\\Users\\memor\\source\\repos\\Lab3D\\Lab3D\\MainWindow.xaml*",
+              "RelativeToolTip": "Lab3D\\MainWindow.xaml*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-19T05:13:48.884Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Sphere3D.cs",
+              "DocumentMoniker": "\\\\ADESTA\\Users\\memor\\source\\repos\\Lab3D\\Lab3D\\Models\\Sphere3D.cs",
+              "RelativeDocumentMoniker": "Lab3D\\Models\\Sphere3D.cs",
+              "ToolTip": "\\\\ADESTA\\Users\\memor\\source\\repos\\Lab3D\\Lab3D\\Models\\Sphere3D.cs",
+              "RelativeToolTip": "Lab3D\\Models\\Sphere3D.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAqwH0AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T05:27:56.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Tetrahedron3D.cs",
+              "DocumentMoniker": "\\\\ADESTA\\Users\\memor\\source\\repos\\Lab3D\\Lab3D\\Models\\Tetrahedron3D.cs",
+              "RelativeDocumentMoniker": "Lab3D\\Models\\Tetrahedron3D.cs",
+              "ToolTip": "\\\\ADESTA\\Users\\memor\\source\\repos\\Lab3D\\Lab3D\\Models\\Tetrahedron3D.cs",
+              "RelativeToolTip": "Lab3D\\Models\\Tetrahedron3D.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T05:13:48.872Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Cube3D.cs",
+              "DocumentMoniker": "\\\\ADESTA\\Users\\memor\\source\\repos\\Lab3D\\Lab3D\\Models\\Cube3D.cs",
+              "RelativeDocumentMoniker": "Lab3D\\Models\\Cube3D.cs",
+              "ToolTip": "\\\\ADESTA\\Users\\memor\\source\\repos\\Lab3D\\Lab3D\\Models\\Cube3D.cs",
+              "RelativeToolTip": "Lab3D\\Models\\Cube3D.cs",
+              "ViewState": "AQIAADkAAAAAAAAAAAAiwHwAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T05:13:48.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Icosahedron3D.cs",
+              "DocumentMoniker": "\\\\ADESTA\\Users\\memor\\source\\repos\\Lab3D\\Lab3D\\Models\\Icosahedron3D.cs",
+              "RelativeDocumentMoniker": "Lab3D\\Models\\Icosahedron3D.cs",
+              "ToolTip": "\\\\ADESTA\\Users\\memor\\source\\repos\\Lab3D\\Lab3D\\Models\\Icosahedron3D.cs",
+              "RelativeToolTip": "Lab3D\\Models\\Icosahedron3D.cs",
+              "ViewState": "AQIAADYAAAAAAAAAAAAmwFIAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T05:13:48.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TruncatedPyramid3D.cs",
+              "DocumentMoniker": "\\\\ADESTA\\Users\\memor\\source\\repos\\Lab3D\\Lab3D\\Models\\TruncatedPyramid3D.cs",
+              "RelativeDocumentMoniker": "Lab3D\\Models\\TruncatedPyramid3D.cs",
+              "ToolTip": "\\\\ADESTA\\Users\\memor\\source\\repos\\Lab3D\\Lab3D\\Models\\TruncatedPyramid3D.cs",
+              "RelativeToolTip": "Lab3D\\Models\\TruncatedPyramid3D.cs",
+              "ViewState": "AQIAAGEAAAAAAAAAAAAqwJcAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T05:13:48.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Cone3D.cs",
+              "DocumentMoniker": "\\\\ADESTA\\Users\\memor\\source\\repos\\Lab3D\\Lab3D\\Models\\Cone3D.cs",
+              "RelativeDocumentMoniker": "Lab3D\\Models\\Cone3D.cs",
+              "ToolTip": "\\\\ADESTA\\Users\\memor\\source\\repos\\Lab3D\\Lab3D\\Models\\Cone3D.cs",
+              "RelativeToolTip": "Lab3D\\Models\\Cone3D.cs",
+              "ViewState": "AQIAADkAAAAAAAAAAAAgwEcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T05:13:48.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Parallelepiped3D.cs",
+              "DocumentMoniker": "\\\\ADESTA\\Users\\memor\\source\\repos\\Lab3D\\Lab3D\\Models\\Parallelepiped3D.cs",
+              "RelativeDocumentMoniker": "Lab3D\\Models\\Parallelepiped3D.cs",
+              "ToolTip": "\\\\ADESTA\\Users\\memor\\source\\repos\\Lab3D\\Lab3D\\Models\\Parallelepiped3D.cs",
+              "RelativeToolTip": "Lab3D\\Models\\Parallelepiped3D.cs",
+              "ViewState": "AQIAAEsAAAAAAAAAAAAgwFoAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T05:13:48.889Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

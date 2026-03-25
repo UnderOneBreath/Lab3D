@@ -1,0 +1,306 @@
+﻿<Window x:Class="Lab3D.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:local="clr-namespace:Lab3D"
+        xmlns:models="clr-namespace:Lab3D.Models"
+        Title="MainWindow" Height="500" Width="800">
+    <Grid>
+        <Viewport3D>
+            <Viewport3D.Camera>
+                <PerspectiveCamera Position="0,-0.5,7" LookDirection="0,0,-2" />
+            </Viewport3D.Camera>
+
+            <!-- Свет -->
+            <ModelVisual3D>
+                <ModelVisual3D.Content>
+                    <DirectionalLight Color="White" Direction="-1,-1,-2" />
+                </ModelVisual3D.Content>
+            </ModelVisual3D>
+            <!-- Куб из класса -->
+            <models:Cube3D x:Name="Cube1"
+                           Size="0.8"
+                           Position="0,-0.5,0.3"
+                           Front="#9acd32"
+                           Top="#7b68ee"
+                           Left="#696969"
+                           Back="#7fffd4"
+                           Bottom="#8a2be2"
+                           Right="#e6e6fa">
+                <ModelVisual3D.Transform>
+                    <Transform3DGroup>
+                        <RotateTransform3D>
+                            <RotateTransform3D.Rotation>
+                                <AxisAngleRotation3D Axis="1,0,0" Angle="30" x:Name="rotateX"/>
+                            </RotateTransform3D.Rotation>
+                        </RotateTransform3D>
+                        <RotateTransform3D>
+                            <RotateTransform3D.Rotation>
+                                <AxisAngleRotation3D Axis="0,1,0" Angle="-45" x:Name="rotateY"/>
+                            </RotateTransform3D.Rotation>
+                        </RotateTransform3D>
+                    </Transform3DGroup>
+                </ModelVisual3D.Transform>
+            </models:Cube3D>
+            <!-- Тетраэдр -->
+            <models:Tetrahedron3D x:Name="Tetra1"
+                      Size="1"
+                      Position="-1.2,0,0"
+                      Face1="Orange"
+                      Face2="Yellow"
+                      Face3="Cyan"
+                      Face4="Magenta">
+                <ModelVisual3D.Transform>
+                    <Transform3DGroup>
+                        <RotateTransform3D>
+                            <RotateTransform3D.Rotation>
+                                <AxisAngleRotation3D Axis="1,0,0" Angle="30" x:Name="rotateTetraX"/>
+                            </RotateTransform3D.Rotation>
+                        </RotateTransform3D>
+                        <RotateTransform3D>
+                            <RotateTransform3D.Rotation>
+                                <AxisAngleRotation3D Axis="0,1,0" Angle="-30" x:Name="rotateTetraY"/>
+                            </RotateTransform3D.Rotation>
+                        </RotateTransform3D>
+                    </Transform3DGroup>
+                </ModelVisual3D.Transform>
+            </models:Tetrahedron3D>
+            <!-- Октаэдр -->
+            <models:Octahedron3D x:Name="Octa1"
+                     Size="1"
+                     Position="1.3,0,0"
+                     Face1="Red"
+                     Face2="Blue"
+                     Face3="Green"
+                     Face4="Yellow"
+                     Face5="Orange"
+                     Face6="Purple"
+                     Face7="Cyan"
+                     Face8="Magenta">
+                <ModelVisual3D.Transform>
+                    <Transform3DGroup>
+                        <RotateTransform3D>
+                            <RotateTransform3D.Rotation>
+                                <AxisAngleRotation3D Axis="1,0,0" Angle="20" x:Name="rotateOctaX"/>
+                            </RotateTransform3D.Rotation>
+                        </RotateTransform3D>
+                        <RotateTransform3D>
+                            <RotateTransform3D.Rotation>
+                                <AxisAngleRotation3D Axis="0,1,0" Angle="-35" x:Name="rotateOctaY"/>
+                            </RotateTransform3D.Rotation>
+                        </RotateTransform3D>
+                    </Transform3DGroup>
+                </ModelVisual3D.Transform>
+            </models:Octahedron3D>
+            <!-- Икосаэдр -->
+            <models:Icosahedron3D x:Name="Icosa1"
+                      Size="1"
+                      Position="0.2,0.7,0"
+                      ColorA="DodgerBlue"
+                      ColorB="Gold">
+                <ModelVisual3D.Transform>
+                    <Transform3DGroup>
+                        <RotateTransform3D>
+                            <RotateTransform3D.Rotation>
+                                <AxisAngleRotation3D Axis="1,0,0" Angle="25" x:Name="rotateIcosaX"/>
+                            </RotateTransform3D.Rotation>
+                        </RotateTransform3D>
+                        <RotateTransform3D>
+                            <RotateTransform3D.Rotation>
+                                <AxisAngleRotation3D Axis="0,1,0" Angle="-40" x:Name="rotateIcosaY"/>
+                            </RotateTransform3D.Rotation>
+                        </RotateTransform3D>
+                    </Transform3DGroup>
+                </ModelVisual3D.Transform>
+            </models:Icosahedron3D>
+            <!-- Додекаэдр -->
+            <models:Dodecahedron3D x:Name="Dodeca1"
+                       Size="1"
+                       Position="0,-2,0"
+                       ColorA="Tomato"
+                       ColorB="MediumSeaGreen">
+                <ModelVisual3D.Transform>
+                    <Transform3DGroup>
+                        <RotateTransform3D>
+                            <RotateTransform3D.Rotation>
+                                <AxisAngleRotation3D Axis="1,0,0" Angle="25" x:Name="rotateDocaX"/>
+                            </RotateTransform3D.Rotation>
+                        </RotateTransform3D>
+                        <RotateTransform3D>
+                            <RotateTransform3D.Rotation>
+                                <AxisAngleRotation3D Axis="0,1,0" Angle="-35" x:Name="rotateDocaY"/>
+                            </RotateTransform3D.Rotation>
+                        </RotateTransform3D>
+                    </Transform3DGroup>
+                </ModelVisual3D.Transform>
+            </models:Dodecahedron3D>
+            <!-- Треугольная призма -->
+            <models:TriangularPrism3D x:Name="Prism1"
+                          Size="0.8"
+                          Position="-2,-1,0"
+                          FrontFace="Coral"
+                          BackFace="SteelBlue"
+                          BottomFace="SlateGray"
+                          LeftFace="MediumOrchid"
+                          RightFace="LimeGreen">
+                <ModelVisual3D.Transform>
+                    <Transform3DGroup>
+                        <RotateTransform3D>
+                            <RotateTransform3D.Rotation>
+                                <AxisAngleRotation3D Axis="1,0,0" Angle="20" x:Name="rotatePrismX"/>
+                            </RotateTransform3D.Rotation>
+                        </RotateTransform3D>
+                        <RotateTransform3D>
+                            <RotateTransform3D.Rotation>
+                                <AxisAngleRotation3D Axis="0,1,0" Angle="-40" x:Name="rotatePrismY"/>
+                            </RotateTransform3D.Rotation>
+                        </RotateTransform3D>
+                    </Transform3DGroup>
+                </ModelVisual3D.Transform>
+            </models:TriangularPrism3D>
+            <!-- Параллелепипед -->
+            <models:Parallelepiped3D x:Name="Para1"
+                         Width="1.2"
+                         Height="0.5"
+                         Depth="0.7"
+                         Position="-2,-2,0"
+                         Front="IndianRed"
+                         Back="DarkCyan"
+                         Top="Khaki"
+                         Bottom="Olive"
+                         Left="Plum"
+                         Right="PeachPuff">
+                <ModelVisual3D.Transform>
+                    <Transform3DGroup>
+                        <RotateTransform3D>
+                            <RotateTransform3D.Rotation>
+                                <AxisAngleRotation3D Axis="1,0,0" Angle="25" x:Name="rotateParaX"/>
+                            </RotateTransform3D.Rotation>
+                        </RotateTransform3D>
+                        <RotateTransform3D>
+                            <RotateTransform3D.Rotation>
+                                <AxisAngleRotation3D Axis="0,1,0" Angle="-30" x:Name="rotateParaY"/>
+                            </RotateTransform3D.Rotation>
+                        </RotateTransform3D>
+                    </Transform3DGroup>
+                </ModelVisual3D.Transform>
+            </models:Parallelepiped3D>
+            <!-- Усечённая пирамида -->
+            <models:TruncatedPyramid3D x:Name="TrPyr1"
+                           BottomSize="1.0"
+                           TopSize="0.4"
+                           Height="0.8"
+                           Position="1.4,-1.3,0"
+                           Front="Salmon"
+                           Back="CadetBlue"
+                           Top="Gold"
+                           Bottom="SaddleBrown"
+                           Left="MediumPurple"
+                           Right="LightGreen">
+                <ModelVisual3D.Transform>
+                    <Transform3DGroup>
+                        <RotateTransform3D>
+                            <RotateTransform3D.Rotation>
+                                <AxisAngleRotation3D Axis="1,0,0" Angle="30" x:Name="rotateTrPyrX"/>
+                            </RotateTransform3D.Rotation>
+                        </RotateTransform3D>
+                        <RotateTransform3D>
+                            <RotateTransform3D.Rotation>
+                                <AxisAngleRotation3D Axis="0,1,0" Angle="-35" x:Name="rotateTrPyrY"/>
+                            </RotateTransform3D.Rotation>
+                        </RotateTransform3D>
+                    </Transform3DGroup>
+                </ModelVisual3D.Transform>
+            </models:TruncatedPyramid3D>
+            <!-- Конус -->
+            <models:Cone3D x:Name="Cone1"
+               Radius="0.4"
+               Height="1.0"
+               Segments="38"
+               Position="2.1,0,0"
+               SideBrush="Tomato"
+               BottomBrush="DarkSlateGray">
+                <ModelVisual3D.Transform>
+                    <Transform3DGroup>
+                        <RotateTransform3D>
+                            <RotateTransform3D.Rotation>
+                                <AxisAngleRotation3D Axis="1,0,0" Angle="25" x:Name="rotateConeX"/>
+                            </RotateTransform3D.Rotation>
+                        </RotateTransform3D>
+                        <RotateTransform3D>
+                            <RotateTransform3D.Rotation>
+                                <AxisAngleRotation3D Axis="0,1,0" Angle="-30" x:Name="rotateConeY"/>
+                            </RotateTransform3D.Rotation>
+                        </RotateTransform3D>
+                    </Transform3DGroup>
+                </ModelVisual3D.Transform>
+            </models:Cone3D>
+            <!-- Сфера -->
+            <models:Sphere3D x:Name="Sphere1"
+                 Radius="0.5"
+                 Stacks="18"
+                 Sectors="36"
+                 Position="-2.6,-1.4,0"
+                 BrushA="RoyalBlue"
+                 BrushB="LightSkyBlue">
+                <ModelVisual3D.Transform>
+                    <Transform3DGroup>
+                        <RotateTransform3D>
+                            <RotateTransform3D.Rotation>
+                                <AxisAngleRotation3D Axis="1,0,0" Angle="15" x:Name="rotateSphereX"/>
+                            </RotateTransform3D.Rotation>
+                        </RotateTransform3D>
+                        <RotateTransform3D>
+                            <RotateTransform3D.Rotation>
+                                <AxisAngleRotation3D Axis="0,1,0" Angle="-20" x:Name="rotateSphereY"/>
+                            </RotateTransform3D.Rotation>
+                        </RotateTransform3D>
+                    </Transform3DGroup>
+                </ModelVisual3D.Transform>
+            </models:Sphere3D>
+            <!-- Тор -->
+            <models:Torus3D x:Name="Torus1"
+                MajorRadius="0.4"
+                MinorRadius="0.15"
+                RingSegments="36"
+                TubeSegments="18"
+                Position="1.4,-1, -2"
+                BrushA="OrangeRed"
+                BrushB="DarkOrange">
+                <ModelVisual3D.Transform>
+                    <Transform3DGroup>
+                        <RotateTransform3D>
+                            <RotateTransform3D.Rotation>
+                                <AxisAngleRotation3D Axis="1,0,0" Angle="60" x:Name="rotateTorusX"/>
+                            </RotateTransform3D.Rotation>
+                        </RotateTransform3D>
+                        <RotateTransform3D>
+                            <RotateTransform3D.Rotation>
+                                <AxisAngleRotation3D Axis="0,1,0" Angle="-25" x:Name="rotateTorusY"/>
+                            </RotateTransform3D.Rotation>
+                        </RotateTransform3D>
+                    </Transform3DGroup>
+                </ModelVisual3D.Transform>
+            </models:Torus3D>
+            <!-- Домик -->
+            <models:House3D x:Name="House1"
+                            Width="1.2"
+                            Height="0.8"
+                            Depth="1.0"
+                            RoofHeight="0.5"
+                            Position="-2.4,0,0"
+                            WallBrush="BurlyWood"
+                            RoofBrush="Firebrick"
+                            DoorBrush="SaddleBrown">
+                <ModelVisual3D.Transform>
+                    <Transform3DGroup>
+                        <RotateTransform3D>
+                            <RotateTransform3D.Rotation>
+                                <AxisAngleRotation3D Axis="0,0.3,0" Angle="-20" x:Name="rotateHouseY"/>
+                            </RotateTransform3D.Rotation>
+                        </RotateTransform3D>
+                    </Transform3DGroup>
+                </ModelVisual3D.Transform>
+            </models:House3D>
+        </Viewport3D>
+    </Grid>
+</Window>
